@@ -1,0 +1,16 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"D:/Unreal/MyProject1/Content/Factory_LP/Level/Factory.umap",
+				"D:/Unreal/MyProject1/Content/BP_RotatingPlaform.uasset",
+				"D:/Unreal/MyProject1/Content/BP_MovingPlatform.uasset",
+				"D:/Unreal/MyProject1/Content/BP_RandSpawn.uasset",
+				"D:/Unreal/MyProject1/Content/Bp_RotateActor.uasset"
+			]
+		}
+	]
+}

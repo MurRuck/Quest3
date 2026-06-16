@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\unreal\\myproject1\\intermediate\\build\\win64\\unrealeditor\\inc\\myproject1\\uht\\movingplatform.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\unreal\\myproject1\\intermediate\\build\\win64\\x64\\myproject1editor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\unreal\\myproject1\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\myproject1\\definitions.myproject1.h",
+            "d:\\unreal\\myproject1\\source\\myproject1\\public\\movingplatform.h",
+            "d:\\unreal\\myproject1\\intermediate\\build\\win64\\unrealeditor\\inc\\myproject1\\uht\\movingplatform.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
